@@ -1,14 +1,20 @@
 
 import React from 'react'
 import gsap from 'gsap'
-import { ScrollTrigger, SplitText } from 'gsap/all'
 
-gsap.registerPlugin(ScrollTrigger, SplitText);
+import Navbar from '@/components/Navbar';
+import Hero from '@/components/Hero';
+
+
 
 export default function page() {
   return (
     <div>
-      <h1 className='flex-center h-[100vh]'>GSAP Animation</h1>
+      <main>
+        <Navbar />
+        <Hero />
+        <div className='h-dvh'></div>
+      </main>
     </div>
   )
 }
